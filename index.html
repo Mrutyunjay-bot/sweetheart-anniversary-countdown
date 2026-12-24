@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2 Years With My Sweetheart 💕</title>
+
+<style>
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  min-height:100vh;
+  font-family:Georgia,serif;
+  color:white;
+  text-align:center;
+  background:linear-gradient(145deg,#170d29,#48234f,#21132f);
+  overflow-x:hidden;
+}
+
+.container {
+  max-width:750px;
+  margin:auto;
+  padding:55px 20px;
+}
+
+.heart {
+  font-size:65px;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% { transform:scale(1.2); }
+}
+
+h1 {
+  font-size:clamp(35px,8vw,58px);
+  color:#ffc5e5;
+  text-shadow:0 0 20px #ff77c8;
+  margin:20px 0;
+}
+
+.subtitle {
+  font-size:19px;
+  color:#f5d8ee;
+  line-height:1.7;
+}
+
+.date {
+  margin:30px 0;
+  font-size:22px;
+  color:#ffd2e9;
+}
+
+.countdown {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin:35px 0;
+}
+
+.time {
+  background:#ffffff17;
+  border:1px solid #ffb6df66;
+  border-radius:15px;
+  padding:20px 5px;
+  box-shadow:0 0 18px #d94b9d33;
+}
+
+.time span {
+  display:block;
+  font-size:clamp(25px,6vw,40px);
+  color:#ffc5e5;
+}
+
+.time small {
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.section {
+  margin-top:55px;
+  padding:25px 18px;
+  border-radius:20px;
+  background:#ffffff10;
+  border:1px solid #ffffff25;
+}
+
+h2 {
+  color:#ffc5e5;
+}
+
+.message {
+  line-height:1.9;
+  font-size:17px;
+  color:#f7e4f2;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.gallery img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:13px;
+  border:2px solid #ffb6df66;
+}
+
+button {
+  border:0;
+  border-radius:30px;
+  padding:14px 25px;
+  background:#ed83c0;
+  color:#35152e;
+  font-size:16px;
+  cursor:pointer;
+  margin:20px 0;
+}
+
+footer {
+  padding:40px 10px;
+  color:#eac5e3;
+}
+
+.float {
+  position:fixed;
+  bottom:-30px;
+  animation:rise 9s linear infinite;
+  opacity:.6;
+  pointer-events:none;
+}
+
+@keyframes rise {
+  to { transform:translateY(-110vh) rotate(360deg); opacity:0; }
+}
+
+#surprise { display:none; }
+
+@media(max-width:420px) {
+  .time { padding:15px 2px; }
+  .time small { font-size:9px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="heart">💕</div>
+
+  <h1>2 Years With My Sweetheart</h1>
+
+  <p class="subtitle">
+    Two years of love, memories, laughter and endless promises.
+    <br>And a lifetime still waiting for us. ❤️
+  </p>
+
+  <div class="date">26 December 2026 ✨</div>
+
+  <h2 id="heading">Our Anniversary Countdown</h2>
+
+  <div class="countdown" id="countdown">
+    <div class="time"><span id="days">00</span><small>DAYS</small></div>
+    <div class="time"><span id="hours">00</span><small>HOURS</small></div>
+    <div class="time"><span id="minutes">00</span><small>MINUTES</small></div>
+    <div class="time"><span id="seconds">00</span><small>SECONDS</small></div>
+  </div>
+
+  <div id="surprise" class="section">
+    <div class="heart">❤️</div>
+    <h1>Happy 2nd Anniversary, Pari!</h1>
+    <p class="message">
+      Happy Anniversary, my sweetheart. 💕
+      <br><br>
+      From our school fights to our beautiful love story,
+      every moment with you has become a part of my heart.
+      <br><br>
+      Distance never changed what I feel for you.
+      I still choose you, every single day.
+      <br><br>
+      No matter what life brings, I promise to keep holding
+      your hand and walking beside you.
+      <br><br>
+      730 days with you, and I want forever. ♾️
+      <br><br>
+      I LOVE YOU, MY PARI. 💗
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Our Beautiful Memories 📸</h2>
+    <p class="subtitle">Every picture holds a little piece of us.</p>
+
+    <div class="gallery">
+      <!-- Replace these image paths with your photos -->
+      <img src="photo1.jpg" alt="Our memory 1">
+      <img src="photo2.jpg" alt="Our memory 2">
+      <img src="photo3.jpg" alt="Our memory 3">
+      <img src="photo4.jpg" alt="Our memory 4">
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Forever & Always ♾️</h2>
+    <p class="message">
+      One promise, two hearts, and an endless journey.
+      <br>
+      We will always hold each other's hands. 💕
+    </p>
+    <div class="heart">🫶</div>
+    <h2>My Sweetheart, My Pari.</h2>
+  </div>
+
+</div>
+
+<footer>
+  Made with endless love ❤️<br>
+  26.12.2024 — Forever
+</footer>
+
+<script>
+const target = new Date("2026-12-26T00:00:00+05:30").getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const distance = target - now;
+
+  if (distance <= 0) {
+    document.getElementById("countdown").style.display = "none";
+    document.getElementById("heading").textContent = "Our Special Day Is Here! 💕";
+    document.getElementById("surprise").style.display = "block";
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    Math.floor(distance / 86400000);
+
+  document.getElementById("hours").textContent =
+    Math.floor((distance % 86400000) / 3600000);
+
+  document.getElementById("minutes").textContent =
+    Math.floor((distance % 3600000) / 60000);
+
+  document.getElementById("seconds").textContent =
+    Math.floor((distance % 60000) / 1000);
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "float";
+  heart.textContent = ["💕","💗","✨","❤️"][Math.floor(Math.random()*4)];
+  heart.style.left = Math.random()*100+"vw";
+  heart.style.fontSize = (15+Math.random()*20)+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),9000);
+},700);
+</script>
+
+</body>
+</html>
